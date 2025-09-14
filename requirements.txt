@@ -1,0 +1,6 @@
+kivymd
+kivy[base]
+opencv-python
+numpy
+pillow
+plyer
